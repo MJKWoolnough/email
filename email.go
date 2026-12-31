@@ -1,4 +1,4 @@
-package email // import "vimagination.zapto.org/email"
+package email
 
 import (
 	"crypto/tls"
